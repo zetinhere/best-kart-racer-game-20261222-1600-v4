@@ -1,0 +1,20 @@
+/* Zephyr Sail GP page shell: dawn sky backdrop, centred 16:9 stage. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(180deg, #1d2a5e 0%, #6a4a8f 38%, #e87a6b 72%, #ffd9a0 100%);
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); }
+#game {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 10px; box-shadow: 0 24px 70px rgba(10, 8, 40, .55);
+  outline: 3px solid rgba(255, 243, 224, .35); outline-offset: -3px;
+  background: #2a3570; cursor: pointer; touch-action: none;
+}
+#touch-note {
+  text-align: center; color: #fff3e0; font-size: 13px; font-weight: 700;
+  letter-spacing: .04em; padding: 7px 0 2px; text-shadow: 0 1px 6px rgba(0,0,0,.5);
+}
+@media (max-height: 760px) { #touch-note { display: none; } }
